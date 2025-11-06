@@ -1,0 +1,56 @@
+<!-- Save as page-01.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" width="2550" height="3300" viewBox="0 0 2550 3300">
+  <rect width="100%" height="100%" fill="#f6f7f9"/>
+  <!-- sky gradient -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9eef6"/>
+      <stop offset="1" stop-color="#d7dbe7"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="2550" height="1400" fill="url(#sky)"/>
+  <!-- ground -->
+  <rect x="0" y="1400" width="2550" height="1900" fill="#eef3ee"/>
+  <!-- house silhouette -->
+  <g transform="translate(180,700) scale(1.1)">
+    <rect x="650" y="420" width="720" height="420" fill="#cbd3d9" stroke="#a9b2b8" />
+    <polygon points="630,420 1010,200 1390,420" fill="#b7c1c7" stroke="#98a2aa"/>
+    <rect x="880" y="560" width="120" height="120" fill="#ffffff" stroke="#9aa3aa"/>
+    <rect x="760" y="540" width="60" height="120" fill="#6b6f73"/>
+  </g>
+  <!-- hero bare tree -->
+  <g transform="translate(1700,400) scale(1.9)">
+    <path d="M0 700 C20 550 40 450 60 360 C40 300 -20 240 0 180 C40 100 40 40 0 0 L30 0 C70 40 140 120 130 200 C140 240 90 300 110 360 C140 470 220 540 260 700 Z" fill="#3b3b3b" opacity="0.95"/>
+    <!-- branches -->
+    <path d="M40 160 C-40 120 -60 70 -100 40" stroke="#3b3b3b" stroke-width="10" fill="none"/>
+    <path d="M120 200 C200 140 260 90 340 60" stroke="#3b3b3b" stroke-width="8" fill="none"/>
+    <path d="M60 320 C20 260 -40 230 -120 200" stroke="#3b3b3b" stroke-width="6" fill="none"/>
+  </g>
+  <!-- title -->
+  <text x="220" y="220" font-family="Arial, Helvetica, sans-serif" font-size="120" fill="#1f2b3a" font-weight="700">PRE-WINTER TREE HAZARD IDENTIFIER</text>
+  <text x="220" y="310" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#4a5661">Protect Your Home Before the First Storm</text>
+
+  <!-- Did You Know box -->
+  <g transform="translate(220,380)">
+    <rect width="1200" height="220" rx="14" fill="#fff" stroke="#d0d6db"/>
+    <text x="30" y="55" font-family="Arial" font-size="30" font-weight="700" fill="#2b3a45">Did You Know ?</text>
+    <text x="30" y="95" font-family="Arial" font-size="26" fill="#2b3a45">• Most winter tree damage can be prevented with proper fall inspection</text>
+    <text x="30" y="135" font-family="Arial" font-size="26" fill="#2b3a45">• Small cracks can widen under snow weight, causing failure</text>
+    <text x="30" y="175" font-family="Arial" font-size="26" fill="#2b3a45">• Reactive removal costs 3-4x more than preventive maintenance</text>
+  </g>
+
+  <!-- risk legend -->
+  <g transform="translate(220,620)">
+    <rect x="0" y="0" width="540" height="120" rx="8" fill="#fff" stroke="#d0d6db"/>
+    <g transform="translate(24,18)">
+      <rect x="0" y="10" width="22" height="22" fill="#c62828"/>
+      <text x="40" y="28" font-family="Arial" font-size="24" fill="#222">RED = Immediate action (24-48 hours)</text>
+      <rect x="320" y="10" width="22" height="22" fill="#f0a500"/>
+      <text x="350" y="28" font-family="Arial" font-size="24" fill="#222">YELLOW = Assessment within 30 days</text>
+    </g>
+  </g>
+
+  <!-- footer callout -->
+  <text x="220" y="1180" font-family="Arial" font-size="24" fill="#3a4348">Best inspection window: Late fall when leaves have dropped</text>
+  <rect x="200" y="1200" width="220" height="2" fill="#d0d6db"/>
+</svg>

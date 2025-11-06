@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=2550"/>
+<title>Tree Hazard Guide - Composited Pages</title>
+<style>
+  /* Page size: US Letter at 300 DPI -> 2550 x 3300 px */
+  body { margin:0; background:#fff; font-family: Arial, sans-serif; -webkit-print-color-adjust:exact; }
+  .page { position: relative; width:2550px; height:3300px; page-break-after: always; overflow:hidden; box-sizing:border-box; }
+  img.asset { position:absolute; display:block; object-fit:cover; }
+  .caption { position:absolute; background: rgba(0,0,0,0.38); color:#fff; padding:18px 28px; font-size:28px; line-height:1.15; max-width:2400px; box-sizing:border-box; }
+  /* subtle border for images */
+  .img-frame { box-shadow: 0 0 0 1px rgba(0,0,0,0.06) inset; }
+
+  /* Page-specific helper classes (positions match manifest) */
+  /* Page 1 */
+  #p1 .hero { left:0px; top:0px; width:2550px; height:900px; }
+  #p1 .heroCap { left:40px; bottom:40px; width:2470px; }
+
+  /* Page 2 */
+  #p2 .a { left:120px; top:300px; width:1200px; height:1600px; }
+  #p2 .b { left:1450px; top:300px; width:900px; height:900px; }
+  #p2 .c { left:0px; top:2300px; width:2550px; height:400px; }
+  #p2 .capA { left:120px; top:300px; width:1200px; }
+  #p2 .capB { left:1450px; top:300px; width:900px; }
+  #p2 .capC { left:40px; top:2680px; width:2470px; }
+
+  /* Page 3 */
+  #p3 .a { left:120px; top:300px; width:1200px; height:1650px; }
+  #p3 .b { left:1330px; top:300px; width:1200px; height:1650px; }
+  #p3 .c { left:975px; top:2050px; width:600px; height:600px; }
+  #p3 .d { left:0px; top:2800px; width:2550px; height:300px; }
+
+  /* Page 4 */
+  #p4 .a { left:120px; top:280px; width:1100px; height:1100px; }
+  #p4 .b { left:1330px; top:280px; width:1100px; height:1100px; }
+  #p4 .c { left:0px; top:1500px; width:2550px; height:350px; }
+  #p4 .d { left:0px; top:2100px; width:2550px; height:700px; }
+
+  /* Page 5 */
+  #p5 .red { left:0px; top:300px; width:2550px; height:800px; }
+  #p5 .yellow { left:120px; top:1200px; width:1200px; height:900px; }
+  #p5 .green { left:1330px; top:1200px; width:1200px; height:900px; }
+
+  /* Page 6 */
+  #p6 .photos { left:120px; top:280px; width:1200px; height:1200px; }
+  #p6 .measure { left:1330px; top:280px; width:1200px; height:1200px; }
+  #p6 .card { left:0px; top:2200px; width:2550px; height:400px; }
+
+  /* Page 7 */
+  #p7 .back { left:0px; top:0px; width:2550px; height:3300px; }
+  #p7 .backCap { left:40px; bottom:40px; width:2470px; }
+
+  /* Caption baseline for small placed items */
+  .small-cap { font-size:22px; padding:12px 18px; max-width:1100px; }
+</style>
+</head>
+<body>
+
+<!-- Page 1 -->
+<div class="page" id="p1">
+  <img class="asset img-frame hero" src="images/cover_hero_latefall.jpg" alt="Pre-winter inspection — mature yard trees in late fall.">
+  <div class="caption heroCap" style="position:absolute; left:40px; bottom:40px;">Pre-winter inspection — mature yard trees in late fall.</div>
+</div>
+
+<!-- Page 2 -->
+<div class="page" id="p2">
+  <img class="asset img-frame a" src="images/trunk_deep_crack.jpg" alt="Deep vertical crack exceeding 1/4 inch — structural failure risk.">
+  <div class="caption capA" style="top:1920px; left:120px;">Deep vertical crack exceeding 1/4 inch — structural failure risk.</div>
+
+  <img class="asset img-frame b" src="images/trunk_conk_base.jpg" alt="Bracket fungus at trunk base indicates internal decay.">
+  <div class="caption capB" style="top:1200px; left:1450px;">Bracket fungus at trunk base indicates internal decay.</div>
+
+  <img class="asset img-frame c" src="images/trunk_active_lean.jpg" alt="Active lean with exposed root plate and soil movement.">
+  <div class="caption capC" style="top:2680px; left:40px;">Active lean with exposed root plate and soil movement.</div>
+</div>
+
+<!-- Page 3 -->
+<div class="page" id="p3">
+  <img class="asset img-frame a" src="images/canopy_dead_branches.jpg" alt="Dead or dying limbs that can fail under snow load.">
+  <div class="caption small-cap" style="top:1900px; left:120px;">Dead or dying limbs that can fail under snow load.</div>
+
+  <img class="asset img-frame b" src="images/canopy_hanging_branch.jpg" alt="Hanging limb partially attached; hazardous to be below.">
+  <div class="caption small-cap" style="top:1900px; left:1330px;">Hanging limb partially attached; hazardous to be below.</div>
+
+  <img class="asset img-frame c" src="images/canopy_v_union.jpg" alt="Narrow V-shaped union with included bark.">
+  <div class="caption small-cap" style="top:2700px; left:975px;">Narrow V-shaped union with included bark is structurally weaker.</div>
+
+  <img class="asset img-frame d" src="images/canopy_overhang_roof.jpg" alt="Excessive overhang above driveway — target risk.">
+  <div class="caption" style="top:3040px; left:40px;">Excessive overhang above driveway — target risk.</div>
+</div>
+
+<!-- Page 4 -->
+<div class="page" id="p4">
+  <img class="asset img-frame a" src="images/hidden_storm_wound.jpg" alt="Old wound and decay pocket where failures can start.">
+  <div class="caption small-cap" style="top:1380px; left:120px;">Old wound and decay pocket where failures can start.</div>
+
+  <img class="asset img-frame b" src="images/hidden_woodpecker_frass.jpg" alt="Woodpecker activity and frass indicate underlying pest activity.">
+  <div class="caption small-cap" style="top:1380px; left:1330px;">Woodpecker activity and frass indicate underlying pest activity.</div>
+
+  <img class="asset img-frame c" src="images/species_icons_row.jpg" alt="Species-specific vulnerabilities — common high-risk trees.">
+  <div class="caption" style="top:1860px; left:40px;">Species-specific vulnerabilities — common high-risk trees.</div>
+
+  <img class="asset img-frame d" src="images/hidden_root_girdle.jpg" alt="Root girdling and compaction reduce anchorage and stability.">
+  <div class="caption" style="top:2800px; left:40px;">Root girdling and compaction reduce anchorage and stability.</div>
+</div>
+
+<!-- Page 5 -->
+<div class="page" id="p5">
+  <img class="asset img-frame red" src="images/action_red_emergency.jpg" alt="Immediate hazards — restrict access and call an arborist.">
+  <div class="caption" style="top:1050px; left:40px;">Immediate hazards — restrict access and call an arborist.</div>
+
+  <img class="asset img-frame yellow" src="images/action_yellow_arborist.jpg" alt="Schedule professional assessment and get multiple quotes.">
+  <div class="caption small-cap" style="top:2100px; left:120px;">Schedule professional assessment and get multiple quotes.</div>
+
+  <img class="asset img-frame green" src="images/action_green_preventive.jpg" alt="Annual pruning and preventive care reduce future risk.">
+  <div class="caption small-cap" style="top:2100px; left:1330px;">Annual pruning and preventive care reduce future risk.</div>
+</div>
+
+<!-- Page 6 -->
+<div class="page" id="p6">
+  <img class="asset img-frame photos" src="images/notes_photo_angles.jpg" alt="Take photos from four cardinal directions for records.">
+  <div class="caption small-cap" style="top:1480px; left:120px;">Take photos from four cardinal directions for records.</div>
+
+  <img class="asset img-frame measure" src="images/notes_measure_proximity.jpg" alt="Measure distance from tree to targets; document in inspection notes.">
+  <div class="caption small-cap" style="top:1480px; left:1330px;">Measure distance from tree to targets; document in inspection notes.</div>
+
+  <img class="asset img-frame card" src="images/notes_contact_card.jpg" alt="Fill in your chosen tree service contact details for emergencies.">
+  <div class="caption" style="top:2580px; left:40px;">Fill in your chosen tree service contact details for emergencies.</div>
+</div>
+
+<!-- Page 7 -->
+<div class="page" id="p7">
+  <img class="asset img-frame back" src="images/back_last_reminder.jpg" alt="Schedule winter inspection before storms arrive.">
+  <div class="caption backCap" style="position:absolute; left:40px; bottom:40px;">Schedule winter inspection before storms arrive.</div>
+</div>
+
+</body>
+</html>
